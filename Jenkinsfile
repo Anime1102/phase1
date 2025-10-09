@@ -6,5 +6,5 @@ pipeline {
     stage('Test'){  steps { sh 'make test' } }
     stage('Archive'){ steps { archiveArtifacts artifacts: 'target/*.jar' } }
   }
-  post { failure { mail to: 'team@example.com', subject: "Build failed", body: "see ${env.BUILD_URL}" } }
+  post { failure { mail to: 'animeshdey82@gmail.com', subject: "Build failed", body: "see ${env.BUILD_URL}" } }
 }
